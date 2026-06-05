@@ -9,11 +9,11 @@
 - 🌱 Currently building AI-powered applications, full-stack web projects, authentication systems, and experimenting with RAG pipelines, embeddings, and vector databases. **LangChain , React.js , Express.js ,FastAPI**
 
 - 👨‍💻 About Me
-🔭 React.js Developer at Elest
-🌱 Learning Generative AI, RAG, LangChain & Vector Databases
-💻 Building Full-Stack Applications using MERN Stack
-🚀 Interested in Software Engineering, Cloud & AI Technologies
-🎯 Goal: Become a Top Software Engineer and contribute to impactful products
+-🔭 React.js Developer at Elest
+-🌱 Learning Generative AI, RAG, LangChain & Vector Databases
+-💻 Building Full-Stack Applications using MERN Stack
+-🚀 Interested in Software Engineering, Cloud & AI Technologies
+-🎯 Goal: Become a Top Software Engineer and contribute to impactful products
 
 
 - 📫 How to reach me **bhaskarbhaskark32@gmail.com**
